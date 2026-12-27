@@ -8,16 +8,16 @@
   <a href="mailto:utkarsh.mankad@gmail.com">📨 Ping me</a>
 </p>
 
-I turn recurring annoyances into **local-first tools, reliable AI systems, and useful APIs**. My prototypes have a habit of acquiring tests, dashboards, and Docker Compose.
+I build data pipelines and AI tools. My definition of “runs on my laptop” includes a three-broker Kafka cluster. 🫠
 
 ### `~/featured` 🚀
 
-| | Build | What it does |
-|:--:|---|---|
-| 📡 | **[ReportAPI](https://github.com/utkarshmankad/reportapi-selfhosted)** | Self-hosted, LLM-generated reports from Jira, Asana, or GitHub Issues. |
-| ✈️ | **[Isha](https://github.com/utkarshmankad/isha-indigo-rag)** | Airline RAG with hybrid retrieval, citations, refusal, and tenant isolation. |
-| 👀 | **[ClaudeWatch](https://github.com/utkarshmankad/claudewatch)** | Local usage monitoring for Claude, ChatGPT, and Gemini. |
-| 🧪 | **[JD Fit Checker](https://github.com/utkarshmankad/jd-fit-checker)** | Evidence-backed job screening, gap analysis, and fast LLM scoring. |
+| Build | What happens when you run it |
+|---|---|
+| ⚡ **[CDC Lab](https://github.com/utkarshmankad/cdc-lab)** | Stream Postgres changes into Iceberg via Kafka. Memory budget: 8 GiB. |
+| 🧾 **[Invoice Intel](https://github.com/utkarshmankad/invoice-intel)** | **In development** · Check GST invoices against orders and flag mismatches. |
+| 📡 **[IoT Streaming Platform](https://github.com/utkarshmankad/iot-streaming-platform)** | Pause a simulated sensor and watch the gap appear on the dashboard. |
+| ✈️ **[Isha](https://github.com/utkarshmankad/isha-indigo-rag)** | Ask about baggage rules. Get a citation or an honest “I don’t know.” |
 
 ### `~/patches` 🌍
 
@@ -25,6 +25,6 @@ Upstream fixes for **[RisingWave](https://github.com/risingwavelabs/risingwave/p
 
 ### `~/toolbox` 🧰
 
-`Python` · `TypeScript` · `Java` · `C++` · `Next.js` · `FastAPI` · `LangGraph` · `Qdrant` · `Postgres` · `Redis` · `Kafka` · `Docker` · `Kubernetes`
+`Java` · `Python` · `Rust` · `TypeScript` · `Kafka` · `Iceberg` · `TimescaleDB` · `LangGraph` · `Docker`
 
 <p align="center"><sub>☕ + edge cases → pull requests</sub></p>
